@@ -17,7 +17,7 @@ const About: React.FC = () => {
           transition={{ duration: 0.8 }}
           className="mb-16"
         >
-          <p className="text-accent text-xs font-medium tracking-[0.3em] uppercase mb-4">About</p>
+          <p className="font-mono text-accent text-xs tracking-[0.2em] mb-4">~/about</p>
           <h2 className="font-serif text-4xl md:text-5xl font-light text-white">
             A little about me
           </h2>
